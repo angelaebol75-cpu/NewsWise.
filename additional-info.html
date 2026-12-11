@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NewsWise educational website about misinformation awareness.">
+<title>Additional Information | NewsWise</title>
+
+<style>
+:root {
+  --navy: #172b4d;
+  --blue: #2878d0;
+  --light: #eef5fc;
+  --gray: #64748b;
+  --border: #dce5ef;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.6 Arial, sans-serif;
+  background: #f7f9fc;
+  color: var(--navy);
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.logo span { color: var(--blue); }
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover, nav a.active { color: var(--blue); }
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 22px 70px;
+}
+
+.tag {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 60px);
+  line-height: 1.08;
+  margin: 12px 0;
+}
+
+h2 { font-size: 30px; margin: 0 0 12px; }
+h3 { margin: 0 0 8px; }
+
+.section { margin-top: 42px; }
+
+.intro {
+  color: var(--gray);
+  max-width: 760px;
+  margin: 0 0 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.card p {
+  color: var(--gray);
+  margin: 5px 0 0;
+}
+
+.callout {
+  background: var(--light);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+}
+
+.resource a {
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  background: white;
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+@media(max-width:750px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav { gap: 12px; }
+
+  .grid, .two { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">News<span>Wise.</span></a>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Page 1 – Home</a>
+    <a href="main-content.html">Page 2 – Main Content</a>
+    <a class="active" href="additional-info.html">
+      Page 3 – Additional Information
+    </a>
+  </nav>
+</header>
+
+<main>
+
+<section class="section">
+  <div class="tag">Page 3</div>
+  <h1 style="font-size:46px">Additional Information</h1>
+
+  <p class="intro">
+    Use these practical steps, definitions, and external resources
+    to continue learning about responsible information sharing.
+  </p>
+</section>
+
+<section class="section">
+  <h2>How to verify information</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="tag">Step 01</div>
+      <h3>Pause</h3>
+      <p>
+        Be cautious when a post tries to make you feel angry,
+        afraid, or rushed.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="tag">Step 02</div>
+      <h3>Investigate</h3>
+      <p>
+        Check the author, publisher, date, original source,
+        and evidence.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="tag">Step 03</div>
+      <h3>Cross-check</h3>
+      <p>
+        Compare the claim with independent sources.
+        Do not rely only on reposts.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2>Important terms</h2>
+
+  <div class="two">
+
+    <article class="card">
+      <h3>Misinformation</h3>
+      <p>
+        False or inaccurate information that is shared,
+        whether or not the person sharing it intends to deceive.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Disinformation</h3>
+      <p>
+        False information that is deliberately created or
+        shared to mislead people.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Source</h3>
+      <p>
+        The person, organization, document, or original
+        material from which information comes.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>Fact-checking</h3>
+      <p>
+        The process of examining a claim and comparing it
+        with reliable evidence.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="tag">Further reading</div>
+  <h2>Fact-checking resources</h2>
+
+  <p class="intro">
+    These organizations publish fact checks and verification-related
+    reporting. Read their explanations and follow the evidence
+    for each claim.
+  </p>
+
+  <div class="grid">
+
+    <article class="card resource">
+      <h3>AP Fact Check</h3>
+      <p>Fact checks and reporting on claims in public discussion.</p>
+      <a href="https://apnews.com/hub/ap-fact-check"
+         target="_blank" rel="noopener noreferrer">
+        Visit AP Fact Check ↗
+      </a>
+    </article>
+
+    <article class="card resource">
+      <h3>Reuters Fact Check</h3>
+      <p>Reviews of misleading claims, images, and online content.</p>
+      <a href="https://www.reuters.com/fact-check/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Reuters ↗
+      </a>
+    </article>
+
+    <article class="card resource">
+      <h3>Snopes</h3>
+      <p>Investigations into rumors, viral stories, and disputed claims.</p>
+      <a href="https://www.snopes.com/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Snopes ↗
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<section class="section callout">
+  <h3>Our message</h3>
+
+  <p>
+    Think critically. Verify independently. Share responsibly.
+    When a claim cannot be confirmed, it is better to pause
+    than to spread it as fact.
+  </p>
+
+  <p>
+    <a class="btn" href="index.html">Return to Home</a>
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>NewsWise.</strong>
+  Think critically. Verify independently. Share responsibly.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NewsWise educational website about misinformation awareness.">
+<title>Home | NewsWise</title>
+
+<style>
+:root {
+  --navy: #172b4d;
+  --blue: #2878d0;
+  --light: #eef5fc;
+  --gray: #64748b;
+  --border: #dce5ef;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.6 Arial, sans-serif;
+  background: #f7f9fc;
+  color: var(--navy);
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.logo span { color: var(--blue); }
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover, nav a.active { color: var(--blue); }
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 22px 70px;
+}
+
+.hero {
+  background: var(--navy);
+  color: white;
+  border-radius: 22px;
+  padding: clamp(28px, 6vw, 62px);
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.kicker, .tag {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.hero .kicker { color: #9fcaff; }
+
+h1 {
+  font-size: clamp(38px, 6vw, 60px);
+  line-height: 1.08;
+  margin: 12px 0;
+}
+
+h2 { font-size: 30px; margin: 0 0 12px; }
+h3 { margin: 0 0 8px; }
+.hero p { color: #d5e1f2; }
+
+.hero-art {
+  font-size: 100px;
+  text-align: center;
+  background: #27446d;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: #e7eef8;
+  color: var(--navy);
+}
+
+.section { margin-top: 42px; }
+
+.intro {
+  color: var(--gray);
+  max-width: 760px;
+  margin: 0 0 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.card p {
+  color: var(--gray);
+  margin: 5px 0 0;
+}
+
+.icon { font-size: 32px; margin-bottom: 8px; }
+
+.callout, .score-area {
+  background: var(--light);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.check-item {
+  display: flex;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.check-item input {
+  margin-top: 6px;
+  accent-color: var(--blue);
+  width: 18px;
+  height: 18px;
+}
+
+.check-item small {
+  display: block;
+  color: var(--gray);
+}
+
+.score {
+  font-size: 34px;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.progress {
+  height: 11px;
+  background: #d7e2ef;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: var(--blue);
+  transition: width .25s;
+}
+
+.resource a {
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  background: white;
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+@media(max-width:750px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav { gap: 12px; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-art { font-size: 75px; }
+
+  .grid, .two { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">News<span>Wise.</span></a>
+
+  <nav aria-label="Main navigation">
+    <a class="active" href="index.html">Page 1 – Home</a>
+    <a href="main-content.html">Page 2 – Main Content</a>
+    <a href="additional-info.html">Page 3 – Additional Information</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div>
+    <div class="kicker">Media and information literacy</div>
+    <h1>Think Before<br>You Share.</h1>
+
+    <p>
+      Welcome to NewsWise, a student-friendly guide to
+      recognizing misinformation, checking sources, and
+      making thoughtful decisions about what you read and
+      share online.
+    </p>
+
+    <a class="btn" href="main-content.html">
+      Explore the Main Content →
+    </a>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">🔎</div>
+</section>
+
+<section class="section">
+  <div class="tag">Welcome to NewsWise</div>
+  <h2>Information is powerful. Use it wisely.</h2>
+
+  <p class="intro">
+    News, photos, videos, and opinions spread quickly online.
+    Before believing or sharing a post, take a moment to check
+    where it came from and what evidence supports it.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="icon">📰</div>
+      <h3>Understand misinformation</h3>
+      <p>Learn what misleading or inaccurate information can look like.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🔍</div>
+      <h3>Check the source</h3>
+      <p>Look at who published the information and whether evidence is provided.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">🤝</div>
+      <h3>Share responsibly</h3>
+      <p>Help reduce the spread of misinformation by verifying before reposting.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section callout">
+  <h3>Start with one simple habit</h3>
+  <p>
+    Pause, investigate, and compare. If you cannot confirm a
+    claim, avoid sharing it as fact.
+  </p>
+  <p>
+    <a class="btn" href="additional-info.html">
+      Explore Additional Information →
+    </a>
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>NewsWise.</strong>
+  Think critically. Verify independently. Share responsibly.
+</footer>
+
+</body>
+</html>

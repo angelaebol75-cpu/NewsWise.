@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NewsWise educational website about misinformation awareness.">
+<title>Main Content | NewsWise</title>
+
+<style>
+:root {
+  --navy: #172b4d;
+  --blue: #2878d0;
+  --light: #eef5fc;
+  --gray: #64748b;
+  --border: #dce5ef;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.6 Arial, sans-serif;
+  background: #f7f9fc;
+  color: var(--navy);
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.logo span { color: var(--blue); }
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover, nav a.active { color: var(--blue); }
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 22px 70px;
+}
+
+.kicker, .tag {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 60px);
+  line-height: 1.08;
+  margin: 12px 0;
+}
+
+h2 { font-size: 30px; margin: 0 0 12px; }
+h3 { margin: 0 0 8px; }
+
+.section { margin-top: 42px; }
+
+.intro {
+  color: var(--gray);
+  max-width: 760px;
+  margin: 0 0 22px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.card p { color: var(--gray); }
+.icon { font-size: 32px; margin-bottom: 8px; }
+
+.callout, .score-area {
+  background: var(--light);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.check-item {
+  display: flex;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.check-item input {
+  margin-top: 6px;
+  accent-color: var(--blue);
+  width: 18px;
+  height: 18px;
+}
+
+.check-item small {
+  display: block;
+  color: var(--gray);
+}
+
+.score {
+  font-size: 34px;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.progress {
+  height: 11px;
+  background: #d7e2ef;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: var(--blue);
+  transition: width .25s;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: #e7eef8;
+  color: var(--navy);
+}
+
+footer {
+  text-align: center;
+  background: white;
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+@media(max-width:750px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav { gap: 12px; }
+
+  .two { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">News<span>Wise.</span></a>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Page 1 – Home</a>
+    <a class="active" href="main-content.html">Page 2 – Main Content</a>
+    <a href="additional-info.html">Page 3 – Additional Information</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="section">
+  <div class="tag">Page 2</div>
+  <h1 style="font-size:46px">Main Content</h1>
+
+  <p class="intro">
+    Explore common warning signs of misinformation and use
+    the interactive checklist to review an online article,
+    headline, or post.
+  </p>
+</section>
+
+<section class="section">
+  <h2>What is misinformation?</h2>
+
+  <p class="intro">
+    Misinformation is false or inaccurate information that
+    is shared, regardless of whether the person sharing it
+    intends to mislead others. It can appear in headlines,
+    social media posts, images, videos, and forwarded messages.
+  </p>
+
+  <div class="two">
+
+    <article class="card">
+      <div class="icon">⚠️</div>
+      <h3>Warning signs</h3>
+      <ul>
+        <li>Headlines that use extreme or emotional language.</li>
+        <li>No clear author, date, or original source.</li>
+        <li>Claims without supporting evidence.</li>
+        <li>Images or quotes presented without context.</li>
+        <li>Pressure to share immediately.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <div class="icon">✅</div>
+      <h3>Good verification habits</h3>
+      <ul>
+        <li>Find the original publisher or source.</li>
+        <li>Check the date and author.</li>
+        <li>Read beyond the headline.</li>
+        <li>Look for evidence supporting the claim.</li>
+        <li>Compare independent, credible sources.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="tag">Interactive activity</div>
+  <h2>News Credibility Checklist</h2>
+
+  <p class="intro">
+    Tick each statement that you have confirmed. Your score
+    shows how many checks you completed; it does not prove
+    that the claim is true.
+  </p>
+
+  <div class="card">
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q1">
+      <label for="q1">
+        <strong>Identifiable author or organization</strong>
+        <small>The author or publisher is clearly named.</small>
+      </label>
+    </div>
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q2">
+      <label for="q2">
+        <strong>Publication date</strong>
+        <small>The date is visible and appropriate to the topic.</small>
+      </label>
+    </div>
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q3">
+      <label for="q3">
+        <strong>Supporting evidence</strong>
+        <small>The article provides evidence or links to original sources.</small>
+      </label>
+    </div>
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q4">
+      <label for="q4">
+        <strong>Publisher transparency</strong>
+        <small>You can learn who runs the website or organization.</small>
+      </label>
+    </div>
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q5">
+      <label for="q5">
+        <strong>Independent confirmation</strong>
+        <small>Other independent, credible sources support the claim.</small>
+      </label>
+    </div>
+
+    <div class="check-item">
+      <input type="checkbox" class="criteria" id="q6">
+      <label for="q6">
+        <strong>Original context</strong>
+        <small>Images, quotes, and statements have not been taken out of context.</small>
+      </label>
+    </div>
+
+    <div class="score-area">
+      <div>Checks completed</div>
+
+      <div class="score">
+        <span id="score">0</span> / 6
+      </div>
+
+      <div class="progress">
+        <div class="bar" id="bar"></div>
+      </div>
+
+      <p id="feedback" aria-live="polite">
+        Start checking the statements above.
+      </p>
+
+      <button class="btn secondary" type="button" id="reset">
+        Reset checklist
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<section class="section callout">
+  <h3>Remember</h3>
+  <p>
+    A high checklist score is not a guarantee of accuracy.
+    Keep examining the quality of the evidence and context.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <strong>NewsWise.</strong>
+  Think critically. Verify independently. Share responsibly.
+</footer>
+
+<script>
+const boxes = document.querySelectorAll('.criteria');
+
+function updateScore() {
+  const score = [...boxes].filter(b => b.checked).length;
+
+  document.getElementById('score').textContent = score;
+
+  document.getElementById('bar').style.width =
+    (score / boxes.length * 100) + '%';
+
+  const feedback = document.getElementById('feedback');
+
+  if (score === 0) {
+    feedback.textContent = 'Start checking the statements above.';
+  } else if (score <= 2) {
+    feedback.textContent =
+      'More verification is needed. Investigate the source and evidence.';
+  } else if (score <= 4) {
+    feedback.textContent =
+      'Some checks are complete. Review the remaining items.';
+  } else if (score === 5) {
+    feedback.textContent =
+      'Good progress. Confirm the remaining item before sharing.';
+  } else {
+    feedback.textContent =
+      'All checklist items are confirmed. Continue evaluating the evidence and context.';
+  }
+}
+
+boxes.forEach(box => {
+  box.addEventListener('change', updateScore);
+});
+
+document.getElementById('reset').addEventListener('click', () => {
+  boxes.forEach(box => box.checked = false);
+  updateScore();
+});
+
+updateScore();
+</script>
+
+</body>
+</html>
